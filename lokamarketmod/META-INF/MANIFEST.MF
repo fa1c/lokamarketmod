@@ -1,0 +1,25 @@
+Manifest-Version: 1.0
+Fabric-Jar-Type: sources
+Fabric-Loom-Client-Only-Entries: assets/lokamarket/lang/en_us.json;com/l
+ okamarket/client/LokaApiClient.java;com/lokamarket/client/LokaMarketCli
+ ent.java;com/lokamarket/client/MarketTrackerService.java;com/lokamarket
+ /client/PriceHistoryStore.java;com/lokamarket/client/config/LokaMarketM
+ odMenu.java;com/lokamarket/client/config/LokaMarketSettingsScreen.java;
+ com/lokamarket/client/data/LokaMarketSettings.java;com/lokamarket/clien
+ t/model/ItemMarketStats.java;com/lokamarket/client/model/LokaPlayerProf
+ ile.java;com/lokamarket/client/model/MarketListing.java;com/lokamarket/
+ client/model/MarketSnapshot.java;com/lokamarket/client/model/PlayerMark
+ etEntry.java;com/lokamarket/client/model/PricePoint.java;com/lokamarket
+ /client/model/RecentSaleEntry.java;com/lokamarket/client/ui/MarketDashb
+ oardScreen.java
+Fabric-Loom-Split-Environment: true
+Fabric-Gradle-Version: 9.2.1
+Fabric-Loom-Version: 1.14.10
+Fabric-Mixin-Compile-Extensions-Version: 0.6.0
+Fabric-Minecraft-Version: 1.21.11
+Fabric-Tiny-Remapper-Version: 0.12.2
+Fabric-Loader-Version: 0.18.2
+Fabric-Mixin-Version: 0.16.5+mixin.0.8.7
+Fabric-Mixin-Group: net.fabricmc
+Fabric-Mapping-Namespace: intermediary
+

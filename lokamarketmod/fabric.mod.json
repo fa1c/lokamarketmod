@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "lokamarket",
+	"version": "${version}",
+	"name": "Loka Market Tracker",
+	"description": "Client-side Fabric mod for tracking the Loka market, live spreads, sellers, and leaderboard-style rankings.",
+	"authors": [
+		"Codex + user"
+	],
+	"contact": {
+		"homepage": "https://api.lokamc.com/docs",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.lokamarket.LokaMarketMod"
+		],
+		"client": [
+			"com.lokamarket.client.LokaMarketClient"
+		],
+		"modmenu": [
+			"com.lokamarket.client.config.LokaMarketModMenu"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
